@@ -1,0 +1,32 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <PlatformTarget>x64</PlatformTarget>
+    <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <AssemblyName>McWorldReader</AssemblyName>
+    <RootNamespace>McWorldReader</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- fNbt 1.0.0: .NET Standard 2.0, supporto TAG_Long_Array (tipo 12) -->
+    <PackageReference Include="fNbt" Version="1.0.0" />
+  </ItemGroup>
+
+  <!-- DLL native leveldb-mcpe: porta nella root dell'output -->
+  <ItemGroup>
+    <None Include="native\LevelDB.dll">
+      <Link>LevelDB.dll</Link>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+    <None Include="native\zlibwapi.dll">
+      <Link>zlibwapi.dll</Link>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+
+</Project>

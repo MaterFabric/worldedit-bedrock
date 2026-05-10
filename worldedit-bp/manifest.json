@@ -1,0 +1,46 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "WorldEdit Bedrock",
+    "description": "WorldEdit-like tool for Minecraft Bedrock - by Marco",
+    "uuid": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "version": [1, 0, 0],
+    "min_engine_version": [1, 21, 0]
+  },
+  "modules": [
+    {
+      "description": "WorldEdit Script Module",
+      "type": "script",
+      "language": "javascript",
+      "uuid": "b2c3d4e5-f6a7-8901-bcde-f12345678901",
+      "version": [1, 0, 0],
+      "entry": "scripts/main.js"
+    }
+  ],
+  "dependencies": [
+    {
+      "module_name": "@minecraft/server",
+      "version": "1.15.0"
+    },
+    {
+      "module_name": "@minecraft/server-ui",
+      "version": "1.3.0"
+    }
+  ],
+  "metadata": {
+    "generated_with": {
+      "worldedit-bedrock": ["1.0.0"]
+    }
+  },
+  "world_template": {
+    "lock_template_options": false
+  },
+  "capabilities": ["script_eval"],
+  "dynamic_properties": [
+    {
+      "identifier": "we:structure_registry",
+      "type": "string",
+      "max_length": 32767
+    }
+  ]
+}

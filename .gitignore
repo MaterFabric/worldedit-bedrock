@@ -1,0 +1,33 @@
+# Node
+node_modules/
+dist/
+
+# .NET build output
+**/bin/
+**/obj/
+
+# Librerie esterne
+tools/papyruscs/
+papyruscs*/
+papyruscs*
+
+# File di test/lavoro
+*.mcworld
+*.zip
+*.exe
+
+# Strutture generate (si rigenerano con McWorldReader)
+src/structures/*.ts
+!src/structures/index.ts
+
+# Strutture di test dentro McWorldReader
+tools/McWorldReader/src/
+
+# Pack compilato (si rigenera con npm run build)
+worldedit-bp/scripts/
+
+# Claude
+.claude/
+
+# Misc
+package-lock.json
