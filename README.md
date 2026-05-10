@@ -1,4 +1,4 @@
-# WorldEdit Bedrock
+# WorldEdit Bedrock PRE ALFA VERSION
 
 Plugin WorldEdit-like per Minecraft Bedrock Edition, scritto in TypeScript con la Script API.
 
